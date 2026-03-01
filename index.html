@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>LS NEXGO | Envíos en Yopal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== PANTALLA DE BIENVENIDA ===== -->
+<div id="splash">
+    <img src="img/logo1.jpeg" alt="LS NEXGO Logo" class="logo-splash">
+</div>
+
+<!-- ===== NAVEGACIÓN ===== -->
+<nav class="menu">
+    <a href="#">Inicio</a>
+    <a href="#formulario">Solicitar Domicilio</a>
+    <a href="#quienes">Quiénes Somos</a>
+    <a href="#calificar">Calificar Servicio</a>
+</nav>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <div class="logo-container">
+        <img src="img/logo1.jpeg" alt="LS NEXGO Logo" class="logo" id="logo">
+    </div>
+
+    <h1>LS NEXGO</h1>
+    <p>Rápido y Seguro en Yopal 🚚</p>
+
+    <a href="#formulario" class="btn-principal">
+        SOLICITAR DOMICILIO
+    </a>
+</header>
+
+<!-- ===== SECCIÓN SOLICITAR DOMICILIO ===== -->
+<section id="formulario">
+    <h2>Solicitar Domicilio</h2>
+
+    <form id="pedidoForm" name="pedidoForm">
+        <input type="text" id="nombre" name="nombre" placeholder="Nombre completo" required>
+        <input type="tel" id="telefono" name="telefono" placeholder="Teléfono" required>
+        <input type="text" id="direccion" name="direccion" placeholder="Dirección exacta" required>
+        <input type="text" id="barrio" name="barrio" placeholder="Barrio" required>
+
+        <select id="tipo" name="tipo" required>
+            <option value="">Tipo de paquete</option>
+            <option value="Pequeño">Pequeño</option>
+            <option value="Mediano">Mediano</option>
+            <option value="Grande">Grande</option>
+        </select>
+
+        <select id="pago" name="pago" required>
+            <option value="">Forma de pago</option>
+            <option value="Contraentrega">Contraentrega</option>
+        </select>
+
+        <input type="number" id="valor" name="valor" placeholder="Valor a cobrar (si es contraentrega)" min="0">
+        <textarea id="observaciones" name="observaciones" placeholder="Observaciones adicionales"></textarea>
+
+        <button type="submit" class="btn-enviar-pedido">ENVIAR PEDIDO</button>
+    </form>
+</section>
+
+<!-- ===== SECCIÓN QUIÉNES SOMOS ===== -->
+<section id="quienes">
+    <h2>Quiénes Somos</h2>
+    <p>
+        LS NEXGO nació en Yopal con el objetivo de ofrecer un servicio
+        de envíos rápido, seguro y confiable. Trabajamos con responsabilidad
+        y compromiso para garantizar que cada paquete llegue en perfectas condiciones.
+    </p>
+</section>
+
+<!-- ===== SECCIÓN CALIFICAR SERVICIO ===== -->
+<section id="calificar">
+    <h2>Calificar Servicio</h2>
+
+    <p id="promedioTexto">⭐ 0.0 / 5 (0 opiniones)</p>
+    <div id="listaCalificaciones"></div>
+
+    <form id="calificacionForm" name="calificacionForm">
+        <input type="text" id="nombreCliente" name="nombreCliente" placeholder="Tu nombre" required>
+
+        <select id="estrellas" name="estrellas" required>
+            <option value="">Calificación</option>
+            <option value="1">⭐ 1</option>
+            <option value="2">⭐ 2</option>
+            <option value="3">⭐ 3</option>
+            <option value="4">⭐ 4</option>
+            <option value="5">⭐ 5</option>
+        </select>
+
+        <textarea id="comentario" name="comentario" placeholder="Escribe tu opinión..." required></textarea>
+
+        <button type="submit" class="btn-enviar-calificacion">ENVIAR CALIFICACIÓN</button>
+    </form>
+</section>
+
+<!-- ===== LINK DE WHATSAPP ===== -->
+<a href="https://wa.me/573219430790" class="whatsapp-float" target="_blank">💬</a>
+
+<script src="script.js"></script>
+</body>
+</html>
